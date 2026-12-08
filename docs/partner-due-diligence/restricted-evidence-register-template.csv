@@ -1,0 +1,23 @@
+evidence_id,category,document_title,issuing_authority,owner_role,status,issue_date,expiry_date,sanitized_reference,reviewer_role,reviewed_at,notes
+LEG-001,legal,Corporate registration certificate,,,,missing,,,,,
+LEG-002,legal,Payment licence and regulator proof,,,,missing,,,,,
+LEG-003,legal,Articles of association and signing authority,,,,missing,,,,,
+LEG-004,compliance,KYC AML and beneficial ownership,,,,restricted,,,,,Stored only in approved restricted channel
+LEG-005,operations,Address and operating-location proof,,,,missing,,,,,
+TEC-001,technical,Architecture and API agreement,,,,missing,,,,,
+TEC-002,technical,Sandbox and production controls,,,,missing,,,,,
+TEC-003,technical,Webhook signing and replay test,,,,missing,,,,,
+TEC-004,technical,Idempotency and duplicate-prevention test,,,,missing,,,,,
+TEC-005,technical,Ledger and reconciliation evidence,,,,missing,,,,,
+TEC-006,operations,Chargeback and refund procedure,,,,missing,,,,,
+TEC-007,security,Secrets management and MFA evidence,,,,restricted,,,,,Never include secrets or access links
+SEC-001,privacy,Privacy notice and data-processing agreement,,,,missing,,,,,
+SEC-002,security,Incident-response plan and exercise evidence,,,,missing,,,,,
+SEC-003,security,RBAC and audit-log evidence,,,,restricted,,,,,
+SEC-004,operations,Retention RTO RPO and backup evidence,,,,restricted,,,,,
+SEC-005,compliance,Sanctions-screening and fraud-control evidence,,,,restricted,,,,,
+SEC-006,security,ISO 27001 or SOC 2 evidence or roadmap,,,,restricted,,,,,
+COM-001,commercial,GitHub billing budget and terms,,,,missing,,,,,
+COM-002,commercial,Vercel billing budget and terms,,,,missing,,,,,
+COM-003,commercial,SLA settlement and liability terms,,,,missing,,,,,
+COM-004,commercial,Reference list,,,,missing,,,,,
